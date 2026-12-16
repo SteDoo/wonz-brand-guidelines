@@ -1,0 +1,530 @@
+{
+  "name": "温致 WONZ",
+  "version": "4.5",
+  "revision": "R8d",
+  "status": "trial",
+  "label": "4.5 试行版",
+  "language": "zh-CN",
+  "source": "https://brand.wonz.ai/",
+  "repository": "https://github.com/SteDoo/wonz-brand-guidelines",
+  "tag": "v4.5-r8d",
+  "scope": "公开阅读、引用与 AI 检索。品牌标志、产品图与图版用于温致品牌相关用途。",
+  "entrypoints": {
+    "guide": {
+      "path": "BRAND.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/BRAND.md",
+      "sha256": "6e23a843243070f341004eafbf6c6c38e40d53de7ca30e603e625c79be984cf5",
+      "bytes": 105817
+    },
+    "routing": {
+      "path": "llms.txt",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/llms.txt",
+      "sha256": "616dfb42944ba601d9208aa529ff0e4622c5ffc5a1df2c5e38e53d4e2080562f",
+      "bytes": 4865
+    },
+    "fullText": {
+      "path": "llms-full.txt",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/llms-full.txt",
+      "sha256": "6e23a843243070f341004eafbf6c6c38e40d53de7ca30e603e625c79be984cf5",
+      "bytes": 105817
+    },
+    "tokens": {
+      "path": "design-tokens.json",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/design-tokens.json",
+      "sha256": "00b98df9769fba8dc7718c74836769690e6684f608aabe18f6b2f2b5bc2a313c",
+      "bytes": 23540
+    },
+    "pdf": {
+      "path": "WONZ-Brand-4.5.pdf",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf",
+      "sha256": "87fe07ef117254cf9c769717761b0cfcff945867a43d38bc8ca02770be2c8f64",
+      "bytes": 21396015
+    },
+    "motion": {
+      "path": "motion.json",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/motion.json",
+      "sha256": "1c2cef54705d1055d643edd62e5b80c4d2ec02af44845e98b76a3e893b3e8ec9",
+      "bytes": 33178
+    },
+    "favicon": {
+      "path": "assets/favicon.svg",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/favicon.svg",
+      "sha256": "538780ddd313bdc6a80d1d36e7df7118ab5a7e23a226513e0923e73fe44d2276",
+      "bytes": 557
+    }
+  },
+  "routes": {
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "copy": [
+      1,
+      2,
+      3,
+      16
+    ],
+    "productImage": [
+      3,
+      4,
+      6,
+      11,
+      16
+    ],
+    "packaging": [
+      3,
+      4,
+      6,
+      7,
+      11,
+      12,
+      16
+    ],
+    "app": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      13,
+      16
+    ],
+    "presentation": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8,
+      11,
+      14,
+      16
+    ],
+    "video": [
+      3,
+      4,
+      6,
+      9,
+      10,
+      11,
+      15,
+      16
+    ],
+    "review": [
+      3,
+      4,
+      5,
+      16
+    ]
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "title": "认识温致",
+      "en": "Brand",
+      "topics": "公司介绍、使命、愿景和研究方向",
+      "page": "https://brand.wonz.ai/#brand",
+      "path": "chapters/01-brand.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/01-brand.md",
+      "sha256": "835173d355255f79787264fcda4a0d5e87a6f33f57dd405c2ce0d8d0bde38226",
+      "bytes": 4996
+    },
+    {
+      "number": 2,
+      "title": "品牌人格",
+      "en": "Personality",
+      "topics": "语气、用户选择和恢复键",
+      "page": "https://brand.wonz.ai/#personality",
+      "path": "chapters/02-personality.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/02-personality.md",
+      "sha256": "9df909c997bb78c1f21d7fc7c8d5e0c8be539f92a88d26ec859d56473b792990",
+      "bytes": 1846
+    },
+    {
+      "number": 3,
+      "title": "文案",
+      "en": "Copy and evidence",
+      "topics": "产品文案、证据、功效表述和反例",
+      "page": "https://brand.wonz.ai/#voice",
+      "path": "chapters/03-voice.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/03-voice.md",
+      "sha256": "c99c8d9ccd9f86577b45d6e6cf2e1ca9aba5a98d6ee5fd5aba1d66d075ac9b0c",
+      "bytes": 20071
+    },
+    {
+      "number": 4,
+      "title": "标志",
+      "en": "Logos",
+      "topics": "V1–V5 的使用场合、尺寸和禁忌",
+      "page": "https://brand.wonz.ai/#logo",
+      "path": "chapters/04-logo.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/04-logo.md",
+      "sha256": "6e8ab111f89271214ec2fcd497b4f287f936662b49199615d2ee027de05c4014",
+      "bytes": 3054
+    },
+    {
+      "number": 5,
+      "title": "辅助标识 W",
+      "en": "Auxiliary W",
+      "topics": "独立小图标、恢复键和固定页头例外",
+      "page": "https://brand.wonz.ai/#small-mark",
+      "path": "chapters/05-small-mark.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/05-small-mark.md",
+      "sha256": "a6cd88c77cef31ae12923ec15b750a6ddc0604cc9fb7aa532468302e939555f5",
+      "bytes": 3023
+    },
+    {
+      "number": 6,
+      "title": "色彩",
+      "en": "Colour",
+      "topics": "通用色、色族、搭配和对比度",
+      "page": "https://brand.wonz.ai/#color",
+      "path": "chapters/06-color.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/06-color.md",
+      "sha256": "805fc33f079f939ad255ed81d96ab0ca54f53179dfa787e5c98500ab1379e451",
+      "bytes": 9241
+    },
+    {
+      "number": 7,
+      "title": "字体与留白",
+      "en": "Typography and spacing",
+      "topics": "中英文、字号、网格和间距",
+      "page": "https://brand.wonz.ai/#type",
+      "path": "chapters/07-type.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/07-type.md",
+      "sha256": "b35589a9dadd5b5042803d45c2536345fa366f60a3ee4d825c72c6503aaa21ed",
+      "bytes": 2267
+    },
+    {
+      "number": 8,
+      "title": "数据与指标",
+      "en": "Metrics",
+      "topics": "数据通道、恢复力四态和缺值",
+      "page": "https://brand.wonz.ai/#data",
+      "path": "chapters/08-data.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/08-data.md",
+      "sha256": "0d61800b2cac23e7c394995cda07d7b76785e3755cba7a7abcd069cf968e085a",
+      "bytes": 4169
+    },
+    {
+      "number": 9,
+      "title": "运动",
+      "en": "Motion",
+      "topics": "缓动、错帧、转场和声音",
+      "page": "https://brand.wonz.ai/#motion",
+      "path": "chapters/09-motion.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/09-motion.md",
+      "sha256": "4dd1d606ee832c2e4edfce8cbd826386289bb5d763a87d7f0497274b8132bca4",
+      "bytes": 8792
+    },
+    {
+      "number": 10,
+      "title": "叠加层",
+      "en": "Overlays",
+      "topics": "图片上的文字、玻璃和描边",
+      "page": "https://brand.wonz.ai/#overlay",
+      "path": "chapters/10-overlay.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/10-overlay.md",
+      "sha256": "05cea5b252487247b988b8f7e3264c17202ff9272ed1463d50dc4b59dfc17f7c",
+      "bytes": 2659
+    },
+    {
+      "number": 11,
+      "title": "影像与 KV",
+      "en": "Imagery and key visuals",
+      "topics": "产品、人物、光线、构图和交图",
+      "page": "https://brand.wonz.ai/#image",
+      "path": "chapters/11-image.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/11-image.md",
+      "sha256": "f7c286b73854eae015cd92f183c272a96a38d53bcdaddfb90d0549a6ce52cdf5",
+      "bytes": 16013
+    },
+    {
+      "number": 12,
+      "title": "物料",
+      "en": "Applications",
+      "topics": "包装、名片、网站和展台",
+      "page": "https://brand.wonz.ai/#material",
+      "path": "chapters/12-material.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/12-material.md",
+      "sha256": "b611cc05460536a63097f5283833a472b62394d364d9b2c9f6e35d6618881a70",
+      "bytes": 1697
+    },
+    {
+      "number": 13,
+      "title": "App",
+      "en": "App",
+      "topics": "背景、模式点色、数字与操作",
+      "page": "https://brand.wonz.ai/#app",
+      "path": "chapters/13-app.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/13-app.md",
+      "sha256": "42386bceb43e39aac9604b4b6d5406df19885df5596abbc71f97cbee3fd2a163",
+      "bytes": 6431
+    },
+    {
+      "number": 14,
+      "title": "演示",
+      "en": "Presentations",
+      "topics": "五类听众、六版演示和导出",
+      "page": "https://brand.wonz.ai/#decks",
+      "path": "chapters/14-decks.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/14-decks.md",
+      "sha256": "8670481074dee61c3190f73c6d7afc236baec5066bdf50626670930f48448f95",
+      "bytes": 5257
+    },
+    {
+      "number": 15,
+      "title": "组件库与动效",
+      "en": "Motion library",
+      "topics": "动效模板、选型和样片",
+      "page": "https://brand.wonz.ai/#library",
+      "path": "chapters/15-library.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/15-library.md",
+      "sha256": "00448de7cbe7108d48e1597023bc06c63e0f1b1c2d0743133ffb7676025402a2",
+      "bytes": 9902
+    },
+    {
+      "number": 16,
+      "title": "检查与维护",
+      "en": "Review",
+      "topics": "交稿前逐项检查",
+      "page": "https://brand.wonz.ai/#check",
+      "path": "chapters/16-check.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/16-check.md",
+      "sha256": "00707e62404bfa93510a201502155dd9946d5fe511dea044a281ec50be08c53d",
+      "bytes": 4703
+    },
+    {
+      "number": 17,
+      "title": "资源",
+      "en": "Resources",
+      "topics": "原始文件与使用范围",
+      "page": "https://brand.wonz.ai/#resources",
+      "path": "chapters/17-resources.md",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/17-resources.md",
+      "sha256": "1031f5c362bc2629128931a447e8e9b73706330bcba30b7d746b1c9d25d2f2b1",
+      "bytes": 991
+    }
+  ],
+  "marks": [
+    {
+      "id": "V1",
+      "role": "logo",
+      "use": "仅限单色压印、烫金、雕刻",
+      "files": [
+        {
+          "path": "assets/svg/V1-wonz-text-only-gold.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V1-wonz-text-only-gold.svg",
+          "sha256": "3f1244884bfb35f998c6c2511d50e63ecd55fbcf204709ee665d44d7a219ba5a",
+          "bytes": 1733
+        },
+        {
+          "path": "assets/svg/V1-wonz-text-only-white.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V1-wonz-text-only-white.svg",
+          "sha256": "0218d9b2f28fdd5207b6bef6326fcbc14df43138e74d429ab3376f0a2a43c9c4",
+          "bytes": 1733
+        },
+        {
+          "path": "assets/svg/V1-wonz-text-only.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V1-wonz-text-only.svg",
+          "sha256": "23421949cf2d7cdb062c1efb8a0791e9e2a1f1e77cc5a52fd444632e40de14d3",
+          "bytes": 1733
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "role": "logo",
+      "use": "邮件签名、媒体 ID、社交账号，24–48 px 图标备选",
+      "files": [
+        {
+          "path": "assets/svg/V2-wonz-wordmark-white.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V2-wonz-wordmark-white.svg",
+          "sha256": "305e3e1cb17f4285901ad9c6784a61005cd584c7056d1988cac5d1fbc938f8ee",
+          "bytes": 2406
+        },
+        {
+          "path": "assets/svg/V2-wonz-wordmark.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V2-wonz-wordmark.svg",
+          "sha256": "13bdeff7e7aceac09012c2e00dd1d51cc4d4a6dab1d69ef8d1646ec84058f274",
+          "bytes": 2406
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "role": "logo",
+      "use": "非包装场合的印章与烫金",
+      "files": [
+        {
+          "path": "assets/svg/V3-icon-text-white.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V3-icon-text-white.svg",
+          "sha256": "2e711748b2b062006f0aa7395ef26c6bf6436bb4f989a5a7d63600c8881a757d",
+          "bytes": 5887
+        },
+        {
+          "path": "assets/svg/V3-icon-text.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V3-icon-text.svg",
+          "sha256": "c6dc939d29d89b967142e2d06a68afb54c699ac5960342cf3e37532f8e7fa8ae",
+          "bytes": 5887
+        }
+      ]
+    },
+    {
+      "id": "V4",
+      "role": "logo",
+      "use": "品牌默认。官网、名片、演示、发布会，整件包装唯一用标",
+      "files": [
+        {
+          "path": "assets/svg/V4-icon-wordmark-white.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V4-icon-wordmark-white.svg",
+          "sha256": "4e12f4f399b74b896bf9a20a05dbc0a5defa53326b78b4e2a663875d113d954b",
+          "bytes": 6551
+        },
+        {
+          "path": "assets/svg/V4-icon-wordmark.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V4-icon-wordmark.svg",
+          "sha256": "4d1f8a93d8ace9902a677d6ac50a525e630a9046be97e3d235a29f34cade0d7d",
+          "bytes": 6551
+        }
+      ]
+    },
+    {
+      "id": "V5",
+      "role": "logo",
+      "use": "App 图标（≥180 px）、社交头像",
+      "files": [
+        {
+          "path": "assets/svg/V5-mark-white.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V5-mark-white.svg",
+          "sha256": "a88435bb902ed0189fdee53c2fab72017e39930f7c7ba3582508d46f0b350dff",
+          "bytes": 4175
+        },
+        {
+          "path": "assets/svg/V5-mark.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/V5-mark.svg",
+          "sha256": "7ee744ef8a00f1845ed743cc609120e9ab3a47f2ee0f0c13682d2738a0dc0de7",
+          "bytes": 4175
+        }
+      ]
+    },
+    {
+      "id": "W",
+      "role": "auxiliary",
+      "use": "浏览器标签与书签的小图标",
+      "files": [
+        {
+          "path": "assets/svg/WONZ-W.svg",
+          "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/svg/WONZ-W.svg",
+          "sha256": "329eecc19623708b054b886e5f126e02facfb810b565702ec57348a67ed7c239",
+          "bytes": 500
+        }
+      ]
+    }
+  ],
+  "presentations": [
+    {
+      "id": "investor-dark",
+      "name": "投资人 BP · 深色",
+      "editor": "https://brand.wonz.ai/templates/index.html?deck=investor&theme=dark",
+      "pdf": {
+        "path": "templates/samples/investor-dark.pdf",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/investor-dark.pdf",
+        "sha256": "36f501cc88442f49aeb22bd105112ebc29ad9f7866c5dc154ea36bdd88681c3c",
+        "bytes": 125773
+      },
+      "pptx": {
+        "path": "templates/samples/investor-dark.pptx",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/investor-dark.pptx",
+        "sha256": "3ab514728bae6c0412566edbd342761503fbf73f81ec9aae4e9b376287cb472a",
+        "bytes": 283686
+      }
+    },
+    {
+      "id": "channel-dark",
+      "name": "客户与渠道 · 深色",
+      "editor": "https://brand.wonz.ai/templates/index.html?deck=channel&theme=dark",
+      "pdf": {
+        "path": "templates/samples/channel-dark.pdf",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/channel-dark.pdf",
+        "sha256": "b220d23979fef3e7023f6d2820621b35c646f20ecb2fd963b744a0a0f4ac11d1",
+        "bytes": 1001277
+      },
+      "pptx": {
+        "path": "templates/samples/channel-dark.pptx",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/channel-dark.pptx",
+        "sha256": "1539ff5f5d9abd693847270bbddd59184de6a26b06fccf7b2c7861c07c81fd41",
+        "bytes": 973681
+      }
+    },
+    {
+      "id": "channel-light",
+      "name": "客户与渠道 · 浅色",
+      "editor": "https://brand.wonz.ai/templates/index.html?deck=channel&theme=light",
+      "pdf": {
+        "path": "templates/samples/channel-light.pdf",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/channel-light.pdf",
+        "sha256": "c24e5ff26df20af96eaa140ceb4c8551b656bc55de1b365c9fdcc035c16de178",
+        "bytes": 1000815
+      },
+      "pptx": {
+        "path": "templates/samples/channel-light.pptx",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/channel-light.pptx",
+        "sha256": "dd23483e6c539ad37ae23d0e5f12ab9b4f90fb6c702ac2589d33aa1ea90dbb41",
+        "bytes": 972121
+      }
+    },
+    {
+      "id": "government-light",
+      "name": "政府招商 · 浅色",
+      "editor": "https://brand.wonz.ai/templates/index.html?deck=government&theme=light",
+      "pdf": {
+        "path": "templates/samples/government-light.pdf",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/government-light.pdf",
+        "sha256": "1de0c0f49d3b7f5758d70538c3461acf3dacd5a6e76d1f8314c0f58c4e3751ea",
+        "bytes": 125238
+      },
+      "pptx": {
+        "path": "templates/samples/government-light.pptx",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/government-light.pptx",
+        "sha256": "ecef742adfeb38700a318951da5a28214449dc34db80e9b8e33a0accc7f7c923",
+        "bytes": 179318
+      }
+    },
+    {
+      "id": "consumer-light",
+      "name": "消费者介绍与培训 · 浅色",
+      "editor": "https://brand.wonz.ai/templates/index.html?deck=consumer&theme=light",
+      "pdf": {
+        "path": "templates/samples/consumer-light.pdf",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/consumer-light.pdf",
+        "sha256": "bbbcdddbb97bc5e2a0aa766da9d7fc1c393b546d7a93f5161510cda82d45173e",
+        "bytes": 126066
+      },
+      "pptx": {
+        "path": "templates/samples/consumer-light.pptx",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/consumer-light.pptx",
+        "sha256": "198d512e4abfc97a622f108bbd5403616f06e901db6eeb96ad3faab31d6de95a",
+        "bytes": 165288
+      }
+    },
+    {
+      "id": "technical-dark",
+      "name": "专家技术路线 · 深色",
+      "editor": "https://brand.wonz.ai/templates/index.html?deck=technical&theme=dark",
+      "pdf": {
+        "path": "templates/samples/technical-dark.pdf",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/technical-dark.pdf",
+        "sha256": "a3b658465854239f76d34bbf2095882739f695554228c326431314e2d222ba5a",
+        "bytes": 128929
+      },
+      "pptx": {
+        "path": "templates/samples/technical-dark.pptx",
+        "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/technical-dark.pptx",
+        "sha256": "cd52c7582b545140a1f46e8e763bff53748f7f0e885917ba87621ff91aefea06",
+        "bytes": 182668
+      }
+    }
+  ]
+}

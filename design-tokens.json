@@ -1,0 +1,1294 @@
+{
+ "meta": {
+  "name": "温致 WONZ",
+  "version": "4.5 试行版",
+  "generalColorCount": 28,
+  "appOnlyColorCount": 7
+ },
+ "brand": {
+  "name": "温致 WONZ",
+  "category": {
+   "zh": "恢复科技",
+   "en": "Recovery Tech"
+  },
+  "tagline": {
+   "zh": "让恢复，成为一种能力。",
+   "en": "Make recovery a skill."
+  },
+  "theme": "从看见身体信号，到提升自我恢复力。",
+  "intro": {
+   "zh": "温致研发用于日常恢复的技术。",
+   "en": "WONZ develops technology for everyday recovery."
+  },
+  "version": "4.5 试行版"
+ },
+ "color": {
+  "general": {
+   "deep-tide": {
+    "value": "#082A4E",
+    "type": "color",
+    "name": "深海蓝",
+    "nameEn": "Deep Tide",
+    "rgb": [
+     8,
+     42,
+     78
+    ],
+    "tier": "A · B · 数据",
+    "use": "主色，深底、浅底标题、主要识别",
+    "token": "dt-500",
+    "limit": "长期配比参考 42%",
+    "cmyk": "96/80/38/50",
+    "pms": "539C",
+    "families": [
+     "core",
+     "depth"
+    ]
+   },
+   "warm-mist": {
+    "value": "#F2EBE0",
+    "type": "color",
+    "name": "米白",
+    "nameEn": "Warm Mist",
+    "rgb": [
+     242,
+     235,
+     224
+    ],
+    "tier": "A · B",
+    "use": "呼吸色，主背景、深底文字",
+    "limit": "长期配比参考 35%",
+    "cmyk": "3/5/10/0",
+    "pms": "9163C",
+    "families": [
+     "core"
+    ]
+   },
+   "smoky-gold": {
+    "value": "#B89D73",
+    "type": "color",
+    "name": "烟金",
+    "nameEn": "Smoky Gold",
+    "rgb": [
+     184,
+     157,
+     115
+    ],
+    "tier": "A · B · 数据",
+    "use": "签名式装饰、分隔、工艺，压力通道主色",
+    "token": "sg-500",
+    "limit": "≤8%，米白底上不作文字",
+    "cmyk": "27/35/60/5",
+    "pms": "465C",
+    "families": [
+     "core",
+     "ember"
+    ]
+   },
+   "neural-green": {
+    "value": "#08CA95",
+    "type": "color",
+    "name": "神经绿",
+    "nameEn": "Neural Green",
+    "rgb": [
+     8,
+     202,
+     149
+    ],
+    "tier": "A · B · 数据",
+    "use": "标志签名点、关键结论一次点睛、HRV 数据通道",
+    "token": "ng-500",
+    "limit": "≤5%，只有这三个岗位",
+    "cmyk": "72/0/45/0",
+    "pms": "3385C",
+    "families": [
+     "core",
+     "neural"
+    ]
+   },
+   "graphite": {
+    "value": "#1A1D21",
+    "type": "color",
+    "name": "石墨",
+    "nameEn": "Graphite",
+    "rgb": [
+     26,
+     29,
+     33
+    ],
+    "tier": "A · B",
+    "use": "正文与文本结构，替代纯黑",
+    "limit": "长期配比参考 ≤8%",
+    "cmyk": "75/65/60/75",
+    "pms": "BLACK 7C",
+    "families": [
+     "core"
+    ]
+   },
+   "abyss": {
+    "value": "#020B16",
+    "type": "color",
+    "name": "渊",
+    "nameEn": "Abyss",
+    "rgb": [
+     2,
+     11,
+     22
+    ],
+    "tier": "A · B",
+    "use": "真黑场的替代，最深的底",
+    "limit": "替代纯黑",
+    "families": [
+     "depth"
+    ]
+   },
+   "deep-night": {
+    "value": "#051A30",
+    "type": "color",
+    "name": "深夜",
+    "nameEn": "Deep Night",
+    "rgb": [
+     5,
+     26,
+     48
+    ],
+    "tier": "A · B · 数据画布",
+    "use": "夜间主底、深色数据画布",
+    "families": [
+     "depth"
+    ]
+   },
+   "tide-lift": {
+    "value": "#0F3E6E",
+    "type": "color",
+    "name": "潮升",
+    "nameEn": "Tide Lift",
+    "rgb": [
+     15,
+     62,
+     110
+    ],
+    "tier": "A · B",
+    "use": "前景卡片面，让深蓝上的层次分开",
+    "families": [
+     "depth"
+    ]
+   },
+   "horizon": {
+    "value": "#2E5680",
+    "type": "color",
+    "name": "天际",
+    "nameEn": "Horizon",
+    "rgb": [
+     46,
+     86,
+     128
+    ],
+    "tier": "A · B · 数据",
+    "use": "远景、次要元素，浅睡与平稳状态",
+    "token": "dt-400",
+    "families": [
+     "depth"
+    ]
+   },
+   "deep-neural": {
+    "value": "#057A5B",
+    "type": "color",
+    "name": "深神经绿",
+    "nameEn": "Deep Neural",
+    "rgb": [
+     5,
+     122,
+     91
+    ],
+    "tier": "B · 数据",
+    "use": "HRV 数据低档，辅助标识 W 的圆点",
+    "token": "ng-700",
+    "families": [
+     "neural"
+    ]
+   },
+   "neural-mist": {
+    "value": "#83E4CA",
+    "type": "color",
+    "name": "神经雾",
+    "nameEn": "Neural Mist",
+    "rgb": [
+     131,
+     228,
+     202
+    ],
+    "tier": "B · 数据",
+    "use": "浅层数据、深底次要文字",
+    "token": "ng-200",
+    "limit": "深底使用",
+    "families": [
+     "neural"
+    ]
+   },
+   "signal-cyan": {
+    "value": "#22E8E0",
+    "type": "color",
+    "name": "信号青",
+    "nameEn": "Signal Cyan",
+    "rgb": [
+     34,
+     232,
+     224
+    ],
+    "tier": "B",
+    "use": "脉冲、扫光、能量传导",
+    "limit": "仅限动效瞬时，不作静态填充",
+    "families": [
+     "neural"
+    ]
+   },
+   "amber": {
+    "value": "#E8A33D",
+    "type": "color",
+    "name": "琥珀",
+    "nameEn": "Amber",
+    "rgb": [
+     232,
+     163,
+     61
+    ],
+    "tier": "B",
+    "use": "主强调色，巨数、关键词、进度、重点标签",
+    "limit": "深底专用，不进数据语义层",
+    "families": [
+     "ember"
+    ]
+   },
+   "ember": {
+    "value": "#D9603A",
+    "type": "color",
+    "name": "余烬",
+    "nameEn": "Ember",
+    "rgb": [
+     217,
+     96,
+     58
+    ],
+    "tier": "B",
+    "use": "情绪与转折，亮底片上的强调",
+    "limit": "不用于任何生理数据",
+    "families": [
+     "ember"
+    ]
+   },
+   "sand": {
+    "value": "#E2D6BD",
+    "type": "color",
+    "name": "暖沙",
+    "nameEn": "Sand",
+    "rgb": [
+     226,
+     214,
+     189
+    ],
+    "tier": "B · 数据",
+    "use": "深底上的正文替代，压力通道浅档",
+    "token": "sg-300",
+    "families": [
+     "ember"
+    ]
+   },
+   "vagus-violet": {
+    "value": "#4B3A7C",
+    "type": "color",
+    "name": "迷走紫",
+    "nameEn": "Vagus Violet",
+    "rgb": [
+     75,
+     58,
+     124
+    ],
+    "tier": "B",
+    "use": "神经与梦境语义，光晕、径向渐变、视觉奇观方向",
+    "families": [
+     "atmosphere"
+    ]
+   },
+   "dusk": {
+    "value": "#2B3242",
+    "type": "color",
+    "name": "城市夜色",
+    "nameEn": "Dusk",
+    "rgb": [
+     43,
+     50,
+     66
+    ],
+    "tier": "B · 人文",
+    "use": "都市场景底",
+    "limit": "人文色系中为参考值",
+    "families": [
+     "atmosphere",
+     "humanist"
+    ]
+   },
+   "clay": {
+    "value": "#A65A3F",
+    "type": "color",
+    "name": "陶土",
+    "nameEn": "Clay",
+    "rgb": [
+     166,
+     90,
+     63
+    ],
+    "tier": "B · 人文",
+    "use": "暗橘方向，微复古格调",
+    "limit": "人文色系中为参考值",
+    "families": [
+     "atmosphere",
+     "humanist"
+    ]
+   },
+   "moss": {
+    "value": "#6B7A5A",
+    "type": "color",
+    "name": "旧绿",
+    "nameEn": "Moss",
+    "rgb": [
+     107,
+     122,
+     90
+    ],
+    "tier": "B · 人文",
+    "use": "微复古格调",
+    "limit": "人文色系中为参考值",
+    "families": [
+     "atmosphere",
+     "humanist"
+    ]
+   },
+   "maillard": {
+    "value": "#8C5A36",
+    "type": "color",
+    "name": "美拉德",
+    "nameEn": "Maillard",
+    "rgb": [
+     140,
+     90,
+     54
+    ],
+    "tier": "人文",
+    "use": "微复古格调的暖棕",
+    "limit": "参考值，限非标准化视觉作品",
+    "families": [
+     "humanist"
+    ]
+   },
+   "warm-grey": {
+    "value": "#9A9188",
+    "type": "color",
+    "name": "暖灰",
+    "nameEn": "Warm Grey",
+    "rgb": [
+     154,
+     145,
+     136
+    ],
+    "tier": "人文",
+    "use": "低饱和过渡色",
+    "limit": "参考值，限非标准化视觉作品",
+    "families": [
+     "humanist"
+    ]
+   },
+   "skin-tone": {
+    "value": "#D9B9A3",
+    "type": "color",
+    "name": "皮肤色",
+    "nameEn": "Skin Tone",
+    "rgb": [
+     217,
+     185,
+     163
+    ],
+    "tier": "人文",
+    "use": "近肤画面的中间色",
+    "limit": "参考值，限非标准化视觉作品",
+    "families": [
+     "humanist"
+    ]
+   },
+   "sleep-300": {
+    "value": "#5C84A8",
+    "type": "color",
+    "name": "睡眠蓝 300",
+    "nameEn": "Sleep 300",
+    "rgb": [
+     92,
+     132,
+     168
+    ],
+    "tier": "数据",
+    "use": "睡眠通道中浅档",
+    "token": "dt-300",
+    "limit": "只用于数据语义层",
+    "families": [
+     "data"
+    ]
+   },
+   "sleep-200": {
+    "value": "#A9C0D4",
+    "type": "color",
+    "name": "睡眠蓝 200",
+    "nameEn": "Sleep 200",
+    "rgb": [
+     169,
+     192,
+     212
+    ],
+    "tier": "数据 · App",
+    "use": "睡眠通道浅档",
+    "token": "dt-200",
+    "limit": "只用于数据语义层与 App",
+    "families": [
+     "data"
+    ]
+   },
+   "stress-700": {
+    "value": "#8A714B",
+    "type": "color",
+    "name": "压力金 700",
+    "nameEn": "Stress 700",
+    "rgb": [
+     138,
+     113,
+     75
+    ],
+    "tier": "数据",
+    "use": "压力通道深档",
+    "token": "sg-700",
+    "limit": "只用于数据语义层",
+    "families": [
+     "data"
+    ]
+   },
+   "baseline-600": {
+    "value": "#4A4F57",
+    "type": "color",
+    "name": "基线灰 600",
+    "nameEn": "Baseline 600",
+    "rgb": [
+     74,
+     79,
+     87
+    ],
+    "tier": "数据",
+    "use": "基线深档",
+    "token": "n-600",
+    "limit": "中性族",
+    "families": [
+     "data"
+    ]
+   },
+   "mist-grey": {
+    "value": "#8A93A0",
+    "type": "color",
+    "name": "雾灰",
+    "nameEn": "Mist Grey",
+    "rgb": [
+     138,
+     147,
+     160
+    ],
+    "tier": "数据 · App",
+    "use": "蓄养状态、清醒时段、基线",
+    "token": "n-400",
+    "limit": "中性族",
+    "families": [
+     "data"
+    ]
+   },
+   "baseline-200": {
+    "value": "#C9C2B6",
+    "type": "color",
+    "name": "基线灰 200",
+    "nameEn": "Baseline 200",
+    "rgb": [
+     201,
+     194,
+     182
+    ],
+    "tier": "数据 · App",
+    "use": "无数据、空位",
+    "token": "n-200",
+    "limit": "中性族",
+    "families": [
+     "data"
+    ]
+   }
+  },
+  "appOnly": {
+   "app-base-light": {
+    "value": "#16345F",
+    "type": "color",
+    "name": "底色亮部",
+    "use": "App 运行、练习与数据页底色的亮部"
+   },
+   "app-base-mid": {
+    "value": "#0B1F3A",
+    "type": "color",
+    "name": "底色中段",
+    "use": "App 运行、练习与数据页底色的中段"
+   },
+   "app-base-deep": {
+    "value": "#03101C",
+    "type": "color",
+    "name": "底色暗部",
+    "use": "App 运行、练习与数据页底色的暗部"
+   },
+   "app-device-light": {
+    "value": "#123F68",
+    "type": "color",
+    "name": "设备底色亮部",
+    "use": "App 设备首页底色的亮部"
+   },
+   "app-mode-energy": {
+    "value": "#F0D9A0",
+    "type": "color",
+    "name": "活力沙金",
+    "use": "App 活力模式的点缀色"
+   },
+   "app-mode-sleep": {
+    "value": "#B9ABFF",
+    "type": "color",
+    "name": "睡眠淡紫",
+    "use": "App 睡眠模式的点缀色"
+   },
+   "app-mode-calm": {
+    "value": "#7FCBFF",
+    "type": "color",
+    "name": "舒缓天蓝",
+    "use": "App 舒缓模式的点缀色"
+   }
+  }
+ },
+ "families": {
+  "core": {
+   "name": "五色核心",
+   "role": "一切静态物料只走这一套",
+   "members": [
+    "#082A4E",
+    "#F2EBE0",
+    "#B89D73",
+    "#08CA95",
+    "#1A1D21"
+   ]
+  },
+  "depth": {
+   "name": "纵深族",
+   "role": "画布与层次",
+   "members": [
+    "#020B16",
+    "#051A30",
+    "#082A4E",
+    "#0F3E6E",
+    "#2E5680"
+   ]
+  },
+  "neural": {
+   "name": "活性族",
+   "role": "签名与信号",
+   "members": [
+    "#057A5B",
+    "#08CA95",
+    "#83E4CA",
+    "#22E8E0"
+   ]
+  },
+  "ember": {
+   "name": "暖强调族",
+   "role": "重点与情绪",
+   "members": [
+    "#E8A33D",
+    "#D9603A",
+    "#B89D73",
+    "#E2D6BD"
+   ]
+  },
+  "atmosphere": {
+   "name": "氛围族",
+   "role": "背景、光效、世界观",
+   "members": [
+    "#4B3A7C",
+    "#2B3242",
+    "#A65A3F",
+    "#6B7A5A"
+   ]
+  },
+  "humanist": {
+   "name": "人文疗愈色系",
+   "role": "六个参考值，限非标准化视觉作品",
+   "members": [
+    "#A65A3F",
+    "#8C5A36",
+    "#6B7A5A",
+    "#9A9188",
+    "#D9B9A3",
+    "#2B3242"
+   ]
+  },
+  "data": {
+   "name": "数据专属",
+   "role": "只在四通道色族里使用",
+   "members": [
+    "#5C84A8",
+    "#A9C0D4",
+    "#8A714B",
+    "#4A4F57",
+    "#8A93A0",
+    "#C9C2B6"
+   ]
+  }
+ },
+ "tiers": {
+  "A": {
+   "name": "品牌严格",
+   "use": "标志、包装、名片、出版物、官网框架与首屏、品牌片、发布会大屏、投资人材料",
+   "families": [
+    "core",
+    "depth"
+   ]
+  },
+  "B": {
+   "name": "内容宽泛",
+   "use": "科普片、社媒短视频、信息流、直播切片、内容页面、H5、电商详情动效",
+   "families": [
+    "depth",
+    "neural",
+    "ember",
+    "atmosphere"
+   ]
+  }
+ },
+ "ratio": {
+  "deep-tide": "42%",
+  "warm-mist": "35%",
+  "smoky-gold": "<=8%",
+  "graphite": "<=8%",
+  "neural-green": "<=5%"
+ },
+ "data": {
+  "channels": {
+   "神经活性 / HRV": {
+    "ng-700": "#057A5B",
+    "ng-500": "#08CA95",
+    "ng-200": "#83E4CA"
+   },
+   "睡眠 / 夜间": {
+    "dt-500": "#082A4E",
+    "dt-400": "#2E5680",
+    "dt-300": "#5C84A8",
+    "dt-200": "#A9C0D4"
+   },
+   "压力 / 松弛": {
+    "sg-700": "#8A714B",
+    "sg-500": "#B89D73",
+    "sg-300": "#E2D6BD"
+   },
+   "基线 / 无数据": {
+    "n-600": "#4A4F57",
+    "n-400": "#8A93A0",
+    "n-200": "#C9C2B6"
+   }
+  },
+  "resilience": {
+   "scale": [
+    0,
+    100
+   ],
+   "requires": "isScore: true",
+   "states": [
+    {
+     "name": "充盈",
+     "min": 80,
+     "max": 100,
+     "token": "ng-500",
+     "color": "#08CA95",
+     "text": "今天按自己的节奏来。"
+    },
+    {
+     "name": "平稳",
+     "min": 60,
+     "max": 79,
+     "token": "dt-400",
+     "color": "#2E5680",
+     "text": "照平常的安排就好。"
+    },
+    {
+     "name": "偏低",
+     "min": 40,
+     "max": 59,
+     "token": "sg-500",
+     "color": "#B89D73",
+     "text": "要记一下昨晚的感受吗？"
+    },
+    {
+     "name": "蓄养",
+     "min": 0,
+     "max": 39,
+     "token": "n-400",
+     "color": "#8A93A0",
+     "text": "给今天留一点空。"
+    }
+   ],
+   "empty": "暂无数据"
+  },
+  "sleepStages": {
+   "deep": "#082A4E",
+   "light": "#2E5680",
+   "rem": "#08CA95",
+   "awake": "#8A93A0"
+  }
+ },
+ "contrast": [
+  {
+   "foreground": "#F2EBE0",
+   "background": "#020B16",
+   "ratio": 16.7,
+   "grade": "AAA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#F2EBE0",
+   "background": "#051A30",
+   "ratio": 14.82,
+   "grade": "AAA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#F2EBE0",
+   "background": "#082A4E",
+   "ratio": 12.22,
+   "grade": "AAA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#22E8E0",
+   "background": "#051A30",
+   "ratio": 11.44,
+   "grade": "AAA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#E2D6BD",
+   "background": "#082A4E",
+   "ratio": 10.05,
+   "grade": "AAA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#83E4CA",
+   "background": "#082A4E",
+   "ratio": 9.59,
+   "grade": "AAA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#08CA95",
+   "background": "#051A30",
+   "ratio": 8.27,
+   "grade": "AAA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#E8A33D",
+   "background": "#051A30",
+   "ratio": 8.14,
+   "grade": "AAA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#08CA95",
+   "background": "#082A4E",
+   "ratio": 6.82,
+   "grade": "AA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#E8A33D",
+   "background": "#082A4E",
+   "ratio": 6.71,
+   "grade": "AA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#B89D73",
+   "background": "#082A4E",
+   "ratio": 5.59,
+   "grade": "AA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#E8A33D",
+   "background": "#0F3E6E",
+   "ratio": 5.03,
+   "grade": "AA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#D9603A",
+   "background": "#051A30",
+   "ratio": 4.75,
+   "grade": "AA",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#D9603A",
+   "background": "#082A4E",
+   "ratio": 3.92,
+   "grade": "AA 大字",
+   "group": "深底可用"
+  },
+  {
+   "foreground": "#1A1D21",
+   "background": "#F2EBE0",
+   "ratio": 14.28,
+   "grade": "AAA",
+   "group": "浅底可用"
+  },
+  {
+   "foreground": "#0F3E6E",
+   "background": "#F2EBE0",
+   "ratio": 9.17,
+   "grade": "AAA",
+   "group": "浅底可用"
+  },
+  {
+   "foreground": "#4B3A7C",
+   "background": "#F2EBE0",
+   "ratio": 8.08,
+   "grade": "AAA",
+   "group": "浅底可用"
+  },
+  {
+   "foreground": "#E8A33D",
+   "background": "#F2EBE0",
+   "ratio": 1.82,
+   "grade": "仅装饰",
+   "group": "浅底只作装饰，不作文字"
+  },
+  {
+   "foreground": "#08CA95",
+   "background": "#F2EBE0",
+   "ratio": 1.79,
+   "grade": "仅装饰",
+   "group": "浅底只作装饰，不作文字"
+  },
+  {
+   "foreground": "#B89D73",
+   "background": "#F2EBE0",
+   "ratio": 2.19,
+   "grade": "仅装饰",
+   "group": "浅底只作装饰，不作文字"
+  },
+  {
+   "foreground": "#22E8E0",
+   "background": "#F2EBE0",
+   "ratio": 1.3,
+   "grade": "仅装饰",
+   "group": "浅底只作装饰，不作文字"
+  }
+ ],
+ "app": {
+  "backgrounds": [
+   {
+    "scene": "今天",
+    "type": "photo + linear overlay",
+    "photo": "地平线照片",
+    "overlay": [
+     "#0B1F3A",
+     "#102A50",
+     "#16345F",
+     "#03101C"
+    ],
+    "note": "分段叠加，调节透明度，保留地平线"
+   },
+   {
+    "scene": "设备首页",
+    "type": "radial",
+    "centerY": "32%",
+    "stops": [
+     "#123F68",
+     "#082A4E",
+     "#051A30",
+     "#020B16"
+    ],
+    "positions": [
+     0,
+     38,
+     68,
+     100
+    ]
+   },
+   {
+    "scene": "运行与数据",
+    "type": "radial",
+    "centerY": "16%",
+    "stops": [
+     "#16345F",
+     "#0B1F3A",
+     "#03101C"
+    ],
+    "positions": [
+     0,
+     45,
+     100
+    ]
+   },
+   {
+    "scene": "放松首页",
+    "type": "radial + photo",
+    "stops": [
+     "#16345F",
+     "#0B1F3A",
+     "#03101C"
+    ],
+    "positions": [
+     0,
+     45,
+     100
+    ],
+    "photo": "水面照片，顶部 640 px 内向下压暗",
+    "fadeTo": "#020B16"
+   }
+  ],
+  "modes": [
+   {
+    "name": "解压",
+    "accent": "#83E4CA",
+    "data": "心率、静息心率、HRV"
+   },
+   {
+    "name": "活力",
+    "accent": "#F0D9A0",
+    "data": "步数、距离、活动能量"
+   },
+   {
+    "name": "睡眠",
+    "accent": "#B9ABFF",
+    "data": "睡眠、正念、心境"
+   },
+   {
+    "name": "舒缓",
+    "accent": "#7FCBFF",
+    "data": "呼吸频率、血氧、体温"
+   }
+  ],
+  "text": {
+   "primary": "#F2EBE0",
+   "secondary": "#A9C0D4"
+  },
+  "primaryButton": {
+   "background": "#F2EBE0",
+   "text": "#051A30"
+  },
+  "secondaryButton": {
+   "background": "#F2EBE014",
+   "border": "细描边"
+  },
+  "divider": "#1D3A5C",
+  "statusSheet": {
+   "stops": [
+    "#16345F",
+    "#0A2440"
+   ],
+   "icons": {
+    "出错": "#F0D9A0",
+    "成功": "#83E4CA",
+    "进行中": "#B9ABFF",
+    "提示": "#7FCBFF"
+   }
+  },
+  "sleepStages": {
+   "清醒": "#F2EBE0",
+   "REM": "#83E4CA",
+   "浅睡": "#B9ABFF",
+   "深睡": "#7A6BE0"
+  },
+  "typography": {
+   "zh": "Noto Sans SC",
+   "en": "Inter",
+   "number": "Inter",
+   "unit": "设计稿像素",
+   "lineHeight": {
+    "zh": 1.65,
+    "en": 1.5
+   },
+   "example400": {
+    "主数值": 60,
+    "计时": 48,
+    "标题": 30,
+    "单位": 17,
+    "说明": 15
+   },
+   "scale": [
+    {
+     "min": 32,
+     "weight": 300,
+     "trackingZh": 0.5,
+     "trackingEn": -0.4,
+     "trackingNumber": -1
+    },
+    {
+     "min": 22,
+     "max": 31,
+     "weight": 400,
+     "trackingZh": 0.8,
+     "trackingEn": -0.2
+    },
+    {
+     "min": 17,
+     "max": 21,
+     "weight": 400,
+     "trackingZh": 0.5,
+     "trackingEn": 0
+    },
+    {
+     "min": 14,
+     "max": 16,
+     "weight": 400,
+     "primaryButtonWeight": 500,
+     "trackingZh": 0.3,
+     "trackingEn": 0.1
+    },
+    {
+     "max": 13,
+     "weight": 400,
+     "trackingZh": 0.4,
+     "trackingEn": 0.2
+    }
+   ]
+  }
+ },
+ "typography": {
+  "zh": "vivoSans",
+  "zhFallback": "Noto Sans SC",
+  "enFallback": "Inter",
+  "mono": "JetBrains Mono",
+  "levels": [
+   {
+    "level": "Display",
+    "font": "vivoSans",
+    "weight": "Bold",
+    "size": "72–144 px",
+    "use": "品牌主标题、海报、官网大标题"
+   },
+   {
+    "level": "Headline",
+    "font": "vivoSans",
+    "weight": "SemiBold",
+    "size": "40–64 px",
+    "use": "页面与模块标题"
+   },
+   {
+    "level": "Body",
+    "font": "vivoSans",
+    "weight": "Regular",
+    "size": "15–17 px",
+    "use": "正文、电商详情"
+   },
+   {
+    "level": "Caption",
+    "font": "vivoSans",
+    "weight": "Regular",
+    "size": "10–11 px",
+    "use": "数据来源、合规注释"
+   },
+   {
+    "level": "Mono",
+    "font": "JetBrains Mono",
+    "weight": "Medium",
+    "size": "10–11 px 起",
+    "use": "通用物料的数值、参数、倒计时和 URL。App 数字用 Inter"
+   }
+  ]
+ },
+ "spacing": {
+  "XS": 8,
+  "SM": 16,
+  "MD": 24,
+  "LG": 40,
+  "XL": 64,
+  "XXL": 88
+ },
+ "grid": {
+  "columns": 12,
+  "unit": 8,
+  "stage": {
+   "width": 1920,
+   "height": 1080,
+   "margin": 72,
+   "column": 104,
+   "gutter": 48
+  }
+ },
+ "logo": [
+  {
+   "id": "V1",
+   "file": "V1-wonz-text-only.svg",
+   "minPx": 14,
+   "minPrintMm": 4,
+   "use": "仅限单色压印、烫金、雕刻"
+  },
+  {
+   "id": "V2",
+   "file": "V2-wonz-wordmark.svg",
+   "minPx": 14,
+   "minPrintMm": 4,
+   "use": "邮件签名、媒体 ID、社交账号，24–48 px 图标备选"
+  },
+  {
+   "id": "V3",
+   "file": "V3-icon-text.svg",
+   "minPx": 32,
+   "minPrintMm": 8,
+   "use": "非包装场合的印章与烫金"
+  },
+  {
+   "id": "V4",
+   "file": "V4-icon-wordmark.svg",
+   "minPx": 32,
+   "minPrintMm": 8,
+   "use": "品牌默认。官网、名片、演示、发布会，整件包装唯一用标"
+  },
+  {
+   "id": "V5",
+   "file": "V5-mark.svg",
+   "minPx": 24,
+   "minPrintMm": 6,
+   "use": "App 图标（≥180 px）、社交头像"
+  }
+ ],
+ "auxiliaryMark": {
+  "id": "W",
+  "file": "WONZ-W.svg",
+  "isLogo": false,
+  "rangePx": [
+   16,
+   48
+  ],
+  "use": "浏览器标签与书签的小图标",
+  "background": "#F2EBE0",
+  "not": "不作品牌署名，不和文字组成标志，不顶替 V1–V5"
+ },
+ "motion": {
+  "easing": {
+   "ease-brand": [
+    0.16,
+    1,
+    0.3,
+    1
+   ],
+   "ease-settle": [
+    0.34,
+    1.56,
+    0.64,
+    1
+   ],
+   "ease-glide": [
+    0.4,
+    0,
+    0.2,
+    1
+   ],
+   "ease-snap": [
+    0.5,
+    0,
+    0.1,
+    1
+   ],
+   "linear": "linear"
+  },
+  "overshoot": {
+   "peak": 1.17,
+   "start": 0.39,
+   "upDown": [
+    1,
+    2
+   ],
+   "frames30fps": [
+    0.39,
+    0.54,
+    0.94,
+    1.16,
+    1.17,
+    1.14,
+    1.09,
+    1.06,
+    1.04,
+    1.03,
+    1.01,
+    1.01,
+    1.0,
+    1.0
+   ]
+  },
+  "staggerFrames": {
+   "char": 2,
+   "phrase": 3,
+   "line": [
+    3,
+    5
+   ],
+   "card": [
+    4,
+    6
+   ],
+   "group": [
+    8,
+    12
+   ]
+  },
+  "presentation": {
+   "durationMs": 420,
+   "offsetPx": 16
+  }
+ },
+ "overlay": {
+  "glass": [
+   {
+    "id": "none",
+    "blur": 0,
+    "dim": 0
+   },
+   {
+    "id": "light",
+    "blur": 10,
+    "dim": 0.28
+   },
+   {
+    "id": "medium",
+    "blur": 20,
+    "dim": 0.42
+   },
+   {
+    "id": "heavy",
+    "blur": 34,
+    "dim": 0.58
+   }
+  ],
+  "saturation": 0.85,
+  "dimColor": "#020B16",
+  "accentByLuma": [
+   {
+    "when": "明度大于 0.62",
+    "value": "#D9603A"
+   },
+   {
+    "when": "明度 0.34–0.62",
+    "value": "#E8A33D"
+   },
+   {
+    "when": "明度小于 0.34",
+    "value": "#22E8E0"
+   }
+  ]
+ }
+}

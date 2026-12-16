@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title id="title">温致 WONZ · W</title>
+  <path id="double-arc" fill="#082A4E" d="M2 10.25a1.25 1.25 0 0 1 2.5 0v7.625a5.125 5.125 0 0 0 10.25 0V14.25a1.25 1.25 0 0 1 2.5 0v3.625a5.125 5.125 0 0 0 10.25 0V10.25a1.25 1.25 0 0 1 2.5 0v7.625A7.625 7.625 0 0 1 16 22.0583A7.625 7.625 0 0 1 2 17.875Z"/>
+  <circle id="center-dot" fill="#057A5B" cx="16" cy="8" r="2.125"/>
+</svg>

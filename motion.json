@@ -1,0 +1,931 @@
+{
+  "version": "4.5 试行版",
+  "revision": "R8d",
+  "page": "https://brand.wonz.ai/#library",
+  "templateCount": 42,
+  "collectionCount": 3,
+  "titlePresetCollectionCount": 1,
+  "videoCount": 92,
+  "items": [
+    {
+      "id": "object-fold",
+      "kind": "template",
+      "name": "物件折页",
+      "category": "信息卡",
+      "use": "介绍一件产品的局部。引线从实物出发，打开近景和两条说明。",
+      "avoid": "画面里找不到能指认的细节",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/object-fold.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/object-fold.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/object-fold-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/object-fold-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "two-options",
+      "kind": "template",
+      "name": "双方案对照",
+      "category": "信息卡",
+      "use": "两种方案用同样的几项并排比较，看完就能选。",
+      "avoid": "比较项对不齐，或想暗示功效高低",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/two-options.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/two-options.webp"
+        }
+      ]
+    },
+    {
+      "id": "three-steps",
+      "kind": "template",
+      "name": "三步翻接",
+      "category": "信息卡",
+      "use": "有先后的三步，一次只看一张图、一句说明。",
+      "avoid": "内容没有顺序",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/three-steps.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/three-steps.webp"
+        }
+      ]
+    },
+    {
+      "id": "picture-grid",
+      "kind": "template",
+      "name": "图文拼版",
+      "category": "信息卡",
+      "use": "一大两小三张图同屏，交代同一场景的几个落点。",
+      "avoid": "每张图都要细看",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/picture-grid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/picture-grid.webp"
+        }
+      ]
+    },
+    {
+      "id": "source-quote",
+      "kind": "template",
+      "name": "来源摘录",
+      "category": "信息卡",
+      "use": "先亮出原始材料，划出原句，再放大给人看。",
+      "avoid": "拿不到原文，或引文改过字",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/source-quote.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/source-quote.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/source-quote-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/source-quote-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "space-layers",
+      "kind": "template",
+      "name": "空间分层",
+      "category": "信息卡",
+      "use": "讲前后层次或内部结构，拆开看清再合回去。",
+      "avoid": "没有核实过的产品内部结构",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/space-layers.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/space-layers.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/space-layers-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/space-layers-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "rank-bars",
+      "kind": "template",
+      "name": "横向排名",
+      "category": "数据图表",
+      "use": "几项数值比高低，名次随数值换位。",
+      "avoid": "项目超过八条",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/rank-bars.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rank-bars.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/rank-bars-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rank-bars-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "two-lines",
+      "kind": "template",
+      "name": "双线对读",
+      "category": "数据图表",
+      "use": "两组数据走同一条时间线，游标停在哪里就读哪里的差。",
+      "avoid": "两组数据单位不同",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/two-lines.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/two-lines.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/two-lines-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/two-lines-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "share-ring",
+      "kind": "template",
+      "name": "分段环图",
+      "category": "数据图表",
+      "use": "看各部分占整体多少，合计写在环心。",
+      "avoid": "分段超过五项，或几段大小相近",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/share-ring.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/share-ring.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/share-ring-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/share-ring-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "stacked-bars",
+      "kind": "template",
+      "name": "组成堆叠",
+      "category": "数据图表",
+      "use": "同一组数据先看总量，再看构成比例。",
+      "avoid": "只需要报一个数",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/stacked-bars.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/stacked-bars.webp"
+        }
+      ]
+    },
+    {
+      "id": "calendar-heat",
+      "kind": "template",
+      "name": "周历热图",
+      "category": "数据图表",
+      "use": "看一个月里哪几天多、哪几天少，零和没有记录分开画。",
+      "avoid": "需要精确比较每天的数值",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/calendar-heat.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/calendar-heat.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/calendar-heat-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/calendar-heat-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "bubble-groups",
+      "kind": "template",
+      "name": "分组气泡",
+      "category": "数据图表",
+      "use": "两个维度定位置，第三个维度定大小，再框出一组来看。",
+      "avoid": "观众只有一两秒看图",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/bubble-groups.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/bubble-groups.webp"
+        }
+      ]
+    },
+    {
+      "id": "prism",
+      "kind": "template",
+      "name": "棱镜折射",
+      "category": "视觉特效",
+      "use": "同一个镜头里做一次停顿，镜片推过后回到原画。",
+      "avoid": "画面里有需要读的小字",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/prism.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/prism.webp"
+        }
+      ]
+    },
+    {
+      "id": "soft-ripple",
+      "kind": "template",
+      "name": "低频折光",
+      "category": "视觉特效",
+      "use": "从画面里一个点轻轻荡开，提示目光落在哪里。",
+      "avoid": "产品外形需要保持准确的镜头",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/soft-ripple.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/soft-ripple.webp"
+        }
+      ]
+    },
+    {
+      "id": "window-dive",
+      "kind": "template",
+      "name": "空间穿窗",
+      "category": "视觉特效",
+      "use": "从一个空间走进另一个空间，适合换场。",
+      "avoid": "前后两镜没有纵深",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/window-dive.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/window-dive.webp"
+        }
+      ]
+    },
+    {
+      "id": "edge-light",
+      "kind": "template",
+      "name": "轮廓掠光",
+      "category": "视觉特效",
+      "use": "一道窄光沿物件边缘走过，只强调轮廓。",
+      "avoid": "轮廓被遮住，或光会被误认成产品灯效",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/edge-light.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/edge-light.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/edge-light-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/edge-light-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "slat-turn",
+      "kind": "template",
+      "name": "薄片翻合",
+      "category": "视觉特效",
+      "use": "窄片依次翻面换到下一镜，节奏明确。",
+      "avoid": "安静的睡前段落",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/slat-turn.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/slat-turn.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/slat-turn-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/slat-turn-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "rhythm-lines",
+      "kind": "template",
+      "name": "律线成形",
+      "category": "视觉特效",
+      "use": "多条细线收成一条律线，适合段落之间的过渡。",
+      "avoid": "会被看成真实生理波形的地方",
+      "variants": [
+        {
+          "label": "横版",
+          "video": "https://brand.wonz.ai/assets/motion/rhythm-lines.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rhythm-lines.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/rhythm-lines-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rhythm-lines-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "title-seam",
+      "kind": "template",
+      "name": "亮缝开场",
+      "category": "标题与字幕",
+      "use": "夜景、产品或生活镜头留有空处时，打开一到两行标题。",
+      "avoid": "主体占满画面，或标题超过两行",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/title-seam.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/title-seam.webp"
+        }
+      ]
+    },
+    {
+      "id": "big-hook",
+      "kind": "template",
+      "name": "片头大字",
+      "category": "标题与字幕",
+      "use": "开场用三到六个字撑满画面，再接一句 16 字以内的话。",
+      "avoid": "一句话说不完，或需要露出实拍画面",
+      "variants": [
+        {
+          "label": "深海蓝底",
+          "video": "https://brand.wonz.ai/assets/motion/big-hook-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/big-hook-mid.webp"
+        },
+        {
+          "label": "米白底",
+          "video": "https://brand.wonz.ai/assets/motion/big-hook-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/big-hook-bright.webp"
+        },
+        {
+          "label": "深底",
+          "video": "https://brand.wonz.ai/assets/motion/big-hook-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/big-hook-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/big-hook-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/big-hook-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "word-in-scene",
+      "kind": "template",
+      "name": "景中关键词",
+      "category": "标题与字幕",
+      "use": "一句话只留一个词，让它藏在前景后面，像长在画面里。",
+      "avoid": "前景一直在快速移动",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/word-in-scene.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/word-in-scene.webp"
+        }
+      ]
+    },
+    {
+      "id": "rising-keyword",
+      "kind": "template",
+      "name": "升起关键词",
+      "category": "标题与字幕",
+      "use": "口播讲到一个术语，词从横线后升起，下面配一行解释。词 2–8 字，解释 18 字以内。",
+      "avoid": "画面里已经有大标题",
+      "variants": [
+        {
+          "label": "中间调",
+          "video": "https://brand.wonz.ai/assets/motion/rising-keyword-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rising-keyword-mid.webp"
+        },
+        {
+          "label": "亮底",
+          "video": "https://brand.wonz.ai/assets/motion/rising-keyword-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rising-keyword-bright.webp"
+        },
+        {
+          "label": "暗底",
+          "video": "https://brand.wonz.ai/assets/motion/rising-keyword-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rising-keyword-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/rising-keyword-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rising-keyword-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "phrase-captions",
+      "kind": "template",
+      "name": "意群字幕",
+      "category": "标题与字幕",
+      "use": "口播字幕按意思分组亮起，读到哪里亮到哪里。",
+      "avoid": "底部已有字幕或平台按钮",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/phrase-captions.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/phrase-captions.webp"
+        }
+      ]
+    },
+    {
+      "id": "word-captions",
+      "kind": "template",
+      "name": "分词字幕",
+      "category": "标题与字幕",
+      "use": "字幕跟着旁白一组一组升起，每句只亮一个重点词。一句 20 字以内。",
+      "avoid": "没有旁白时间点，字幕不会自动对时",
+      "variants": [
+        {
+          "label": "中间调",
+          "video": "https://brand.wonz.ai/assets/motion/word-captions-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/word-captions-mid.webp"
+        },
+        {
+          "label": "亮底",
+          "video": "https://brand.wonz.ai/assets/motion/word-captions-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/word-captions-bright.webp"
+        },
+        {
+          "label": "暗底",
+          "video": "https://brand.wonz.ai/assets/motion/word-captions-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/word-captions-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/word-captions-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/word-captions-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "speaker-name",
+      "kind": "template",
+      "name": "人物侧署",
+      "category": "标题与字幕",
+      "use": "受访者、主持人第一次出场，在人物空出来的一侧署名。",
+      "avoid": "身份没有核实",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/speaker-name.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/speaker-name.webp"
+        }
+      ]
+    },
+    {
+      "id": "name-source",
+      "kind": "template",
+      "name": "人名与出处条",
+      "category": "标题与字幕",
+      "use": "给人物署名，或同屏写清研究标题、作者、年份、期刊与样本量。",
+      "avoid": "姓名或出处没有核实",
+      "variants": [
+        {
+          "label": "人名条",
+          "video": "https://brand.wonz.ai/assets/motion/name-source-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/name-source-mid.webp"
+        },
+        {
+          "label": "出处条，亮底",
+          "video": "https://brand.wonz.ai/assets/motion/name-source-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/name-source-bright.webp"
+        },
+        {
+          "label": "出处条，暗底",
+          "video": "https://brand.wonz.ai/assets/motion/name-source-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/name-source-dark.webp"
+        },
+        {
+          "label": "人名条，竖版",
+          "video": "https://brand.wonz.ai/assets/motion/name-source-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/name-source-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "pointer-line",
+      "kind": "template",
+      "name": "贴物引线",
+      "category": "信息说明",
+      "use": "指着画面里的一处说话，引线把目光带到名称。",
+      "avoid": "产品或身体位置没有核实",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/pointer-line.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/pointer-line.webp"
+        }
+      ]
+    },
+    {
+      "id": "fixed-callout",
+      "kind": "template",
+      "name": "定点标注",
+      "category": "信息说明",
+      "use": "从画面里一个点引出名称和一句说明。只适合固定机位，镜头移动时不会跟随。",
+      "avoid": "摇移、手持或主体会动的镜头",
+      "variants": [
+        {
+          "label": "中间调",
+          "video": "https://brand.wonz.ai/assets/motion/fixed-callout-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/fixed-callout-mid.webp"
+        },
+        {
+          "label": "亮底",
+          "video": "https://brand.wonz.ai/assets/motion/fixed-callout-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/fixed-callout-bright.webp"
+        },
+        {
+          "label": "暗底",
+          "video": "https://brand.wonz.ai/assets/motion/fixed-callout-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/fixed-callout-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/fixed-callout-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/fixed-callout-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "close-focus",
+      "kind": "template",
+      "name": "同源近焦",
+      "category": "信息说明",
+      "use": "把同一画面里的局部放大，周围压暗。",
+      "avoid": "原片不够清晰",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/close-focus.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/close-focus.webp"
+        }
+      ]
+    },
+    {
+      "id": "step-track",
+      "kind": "template",
+      "name": "沿线三步",
+      "category": "信息说明",
+      "use": "现场的几个动作按先后出现，光标走到哪里说到哪里。",
+      "avoid": "动作没有先后",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/step-track.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/step-track.webp"
+        }
+      ]
+    },
+    {
+      "id": "path-steps",
+      "kind": "template",
+      "name": "路径步骤",
+      "category": "信息说明",
+      "use": "三到四步连成一条路径，走到哪一步亮哪一步。每步动作 5 字以内。",
+      "avoid": "几件事没有先后",
+      "variants": [
+        {
+          "label": "中间调",
+          "video": "https://brand.wonz.ai/assets/motion/path-steps-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/path-steps-mid.webp"
+        },
+        {
+          "label": "亮底",
+          "video": "https://brand.wonz.ai/assets/motion/path-steps-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/path-steps-bright.webp"
+        },
+        {
+          "label": "暗底",
+          "video": "https://brand.wonz.ai/assets/motion/path-steps-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/path-steps-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/path-steps-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/path-steps-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "lit-points",
+      "kind": "template",
+      "name": "逐条点亮",
+      "category": "信息说明",
+      "use": "三到五条要点，说到哪条哪条亮。每条 18 字以内。",
+      "avoid": "条目超过五条",
+      "variants": [
+        {
+          "label": "中间调",
+          "video": "https://brand.wonz.ai/assets/motion/lit-points-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/lit-points-mid.webp"
+        },
+        {
+          "label": "亮底",
+          "video": "https://brand.wonz.ai/assets/motion/lit-points-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/lit-points-bright.webp"
+        },
+        {
+          "label": "暗底",
+          "video": "https://brand.wonz.ai/assets/motion/lit-points-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/lit-points-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/lit-points-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/lit-points-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "side-reveal",
+      "kind": "template",
+      "name": "同机位揭面",
+      "category": "信息说明",
+      "use": "同一机位的两种构图或材质，用一条边界揭开对照。",
+      "avoid": "使用前后的功效对比",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/side-reveal.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/side-reveal.webp"
+        }
+      ]
+    },
+    {
+      "id": "single-number",
+      "kind": "template",
+      "name": "基线读数",
+      "category": "读数与趋势",
+      "use": "一个镜头只报一个数字，单位和名称跟着出现。",
+      "avoid": "数字没有来源或单位",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/single-number.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/single-number.webp"
+        }
+      ]
+    },
+    {
+      "id": "rolling-number",
+      "kind": "template",
+      "name": "滚动大数字",
+      "category": "读数与趋势",
+      "use": "一个重要数字占住画面，逐位滚动后站定，下面写清说明。",
+      "avoid": "恢复力评分这类分数，分数直接显示，不滚动",
+      "variants": [
+        {
+          "label": "中间调",
+          "video": "https://brand.wonz.ai/assets/motion/rolling-number-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rolling-number-mid.webp"
+        },
+        {
+          "label": "亮底",
+          "video": "https://brand.wonz.ai/assets/motion/rolling-number-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rolling-number-bright.webp"
+        },
+        {
+          "label": "暗底",
+          "video": "https://brand.wonz.ai/assets/motion/rolling-number-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rolling-number-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/rolling-number-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/rolling-number-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "metric-row",
+      "kind": "template",
+      "name": "并排指标",
+      "category": "读数与趋势",
+      "use": "同一时段的三到四个数一起报，共用一行。指标名 6 字以内。",
+      "avoid": "几个数来自不同时段",
+      "variants": [
+        {
+          "label": "中间调",
+          "video": "https://brand.wonz.ai/assets/motion/metric-row-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/metric-row-mid.webp"
+        },
+        {
+          "label": "亮底",
+          "video": "https://brand.wonz.ai/assets/motion/metric-row-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/metric-row-bright.webp"
+        },
+        {
+          "label": "暗底",
+          "video": "https://brand.wonz.ai/assets/motion/metric-row-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/metric-row-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/metric-row-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/metric-row-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "point-reading",
+      "kind": "template",
+      "name": "到点读数",
+      "category": "读数与趋势",
+      "use": "曲线画到要说的那一点，停住再报数。",
+      "avoid": "没有原始记录却想说明健康变化",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/point-reading.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/point-reading.webp"
+        }
+      ]
+    },
+    {
+      "id": "one-line-baseline",
+      "kind": "template",
+      "name": "单线看基线",
+      "category": "读数与趋势",
+      "use": "一条线对着个人基线看，线头带出当前数值。要比两组数据，用双线对读。",
+      "avoid": "有缺测的日子，线不会自动断开",
+      "variants": [
+        {
+          "label": "中间调",
+          "video": "https://brand.wonz.ai/assets/motion/one-line-baseline-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/one-line-baseline-mid.webp"
+        },
+        {
+          "label": "亮底",
+          "video": "https://brand.wonz.ai/assets/motion/one-line-baseline-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/one-line-baseline-bright.webp"
+        },
+        {
+          "label": "暗底",
+          "video": "https://brand.wonz.ai/assets/motion/one-line-baseline-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/one-line-baseline-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/one-line-baseline-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/one-line-baseline-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "curve-wipe",
+      "kind": "template",
+      "name": "律线移交",
+      "category": "转场与落版",
+      "use": "一条缓曲线带过画面，从安静的一镜换到另一镜。",
+      "avoid": "前后两镜动作都很快",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/curve-wipe.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/curve-wipe.webp"
+        }
+      ]
+    },
+    {
+      "id": "wave-wipe",
+      "kind": "template",
+      "name": "波形转场",
+      "category": "转场与落版",
+      "use": "律线的波形揭开下一镜，可以带一行章节名。只换画面不带字，用律线移交。",
+      "avoid": "前后两镜都在快速移动",
+      "variants": [
+        {
+          "label": "中间调互切",
+          "video": "https://brand.wonz.ai/assets/motion/wave-wipe-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/wave-wipe-mid.webp"
+        },
+        {
+          "label": "暗切亮",
+          "video": "https://brand.wonz.ai/assets/motion/wave-wipe-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/wave-wipe-bright.webp"
+        },
+        {
+          "label": "亮切暗",
+          "video": "https://brand.wonz.ai/assets/motion/wave-wipe-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/wave-wipe-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/wave-wipe-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/wave-wipe-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "quiet-ending",
+      "kind": "template",
+      "name": "静读落版",
+      "category": "转场与落版",
+      "use": "片尾收束到标志，留出一秒安静。",
+      "avoid": "片尾底图杂乱，标志周围没有净空",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/quiet-ending.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/quiet-ending.webp"
+        }
+      ]
+    },
+    {
+      "id": "tagline-ending",
+      "kind": "template",
+      "name": "口号落版",
+      "category": "转场与落版",
+      "use": "一句话先落定，静一秒，再出主标志。",
+      "avoid": "片尾停留不到 2.5 秒",
+      "variants": [
+        {
+          "label": "深海蓝底",
+          "video": "https://brand.wonz.ai/assets/motion/tagline-ending-mid.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/tagline-ending-mid.webp"
+        },
+        {
+          "label": "米白底",
+          "video": "https://brand.wonz.ai/assets/motion/tagline-ending-bright.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/tagline-ending-bright.webp"
+        },
+        {
+          "label": "深底，英文",
+          "video": "https://brand.wonz.ai/assets/motion/tagline-ending-dark.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/tagline-ending-dark.webp"
+        },
+        {
+          "label": "竖版",
+          "video": "https://brand.wonz.ai/assets/motion/tagline-ending-portrait.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/tagline-ending-portrait.webp"
+        }
+      ]
+    },
+    {
+      "id": "title-entrances",
+      "kind": "title-presets",
+      "name": "标题入场",
+      "category": "标题与字幕",
+      "use": "同一句话的四种出场。左上是亮缝开场，另外三格是标题入场预设，只换出场方式，不另算模板。",
+      "avoid": "",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/title-entrances.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/title-entrances.webp"
+        }
+      ]
+    },
+    {
+      "id": "cards-all",
+      "kind": "collection",
+      "name": "信息卡六款连播",
+      "category": "信息卡",
+      "use": "把一件产品讲清楚。说明挨着实物展开，适合产品介绍、步骤和方案对照。",
+      "avoid": "",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/cards-all.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/cards-all.webp"
+        }
+      ]
+    },
+    {
+      "id": "charts-all",
+      "kind": "collection",
+      "name": "数据图表六款连播",
+      "category": "数据图表",
+      "use": "把一组数据看明白。先立坐标和单位，再让数值变化，适合汇报、复盘和科普。",
+      "avoid": "",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/charts-all.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/charts-all.webp"
+        }
+      ]
+    },
+    {
+      "id": "effects-all",
+      "kind": "collection",
+      "name": "视觉特效六款连播",
+      "category": "视觉特效",
+      "use": "让画面自己完成转场。画面里不加字，适合换镜、开场和情绪停顿。",
+      "avoid": "",
+      "variants": [
+        {
+          "label": "默认",
+          "video": "https://brand.wonz.ai/assets/motion/effects-all.mp4",
+          "poster": "https://brand.wonz.ai/assets/motion/effects-all.webp"
+        }
+      ]
+    }
+  ]
+}

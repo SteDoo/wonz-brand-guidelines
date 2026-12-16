@@ -1,0 +1,45 @@
+# 温致 WONZ · Brand Guidelines · 4.5 试行版
+
+> R8d · 简体中文。温致研发用于日常恢复的技术。品牌口号为「让恢复，成为一种能力。」 / Make recovery a skill.
+> Public reference for WONZ Recovery Tech. This trial edition includes Chinese guidance and selected English copy.
+
+## 读取方式
+
+- [全文 Markdown](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/BRAND.md) — 先读品牌定位、任务所需章节和第 16 章的检查项。
+- [全文纯文本](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/llms-full.txt) — 与 BRAND.md 内容相同，选一份即可。
+- [资源目录](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/manifest.json) — 按 routes 选章，chapters 中的 number 是章号，url 为可直接读取的地址。
+- [设计参数](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/design-tokens.json) — 色值、标志、评分区间、排版、动效与叠加层。
+- [动效索引](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/motion.json) — 按 use 和 avoid 选用，再从 variants 读取相应画幅。
+
+## 应用提示
+
+- 先辨认「规定」「建议做法」「示例」和「反例」。引用文案时保留适用条件。反例只用于检查。
+- 区分品牌方向、在售功能和研究发现。文案涉及产品时核实对应型号、版本、市场和说明书。演示数字仅供示例。
+- 首次介绍使用 V4。W 只接替独立的 W 加点小标。App 图标使用 V5。固定页头例外见第 5 章。
+- 中文主题句「恢复，也有开始键。」用于用户主动选择的场景。保留品牌口号的独立用途。
+- 标明所用版本和章节。品牌标志、产品图与图版用于温致品牌相关用途。
+
+## 分章阅读
+
+- [01 认识温致 · Brand](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/01-brand.md) — 公司介绍、使命、愿景和研究方向
+- [02 品牌人格 · Personality](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/02-personality.md) — 语气、用户选择和恢复键
+- [03 文案 · Copy and evidence](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/03-voice.md) — 产品文案、证据、功效表述和反例
+- [04 标志 · Logos](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/04-logo.md) — V1–V5 的使用场合、尺寸和禁忌
+- [05 辅助标识 W · Auxiliary W](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/05-small-mark.md) — 独立小图标、恢复键和固定页头例外
+- [06 色彩 · Colour](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/06-color.md) — 通用色、色族、搭配和对比度
+- [07 字体与留白 · Typography and spacing](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/07-type.md) — 中英文、字号、网格和间距
+- [08 数据与指标 · Metrics](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/08-data.md) — 数据通道、恢复力四态和缺值
+- [09 运动 · Motion](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/09-motion.md) — 缓动、错帧、转场和声音
+- [10 叠加层 · Overlays](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/10-overlay.md) — 图片上的文字、玻璃和描边
+- [11 影像与 KV · Imagery and key visuals](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/11-image.md) — 产品、人物、光线、构图和交图
+- [12 物料 · Applications](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/12-material.md) — 包装、名片、网站和展台
+- [13 App · App](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/13-app.md) — 背景、模式点色、数字与操作
+- [14 演示 · Presentations](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/14-decks.md) — 五类听众、六版演示和导出
+- [15 组件库与动效 · Motion library](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/15-library.md) — 动效模板、选型和样片
+- [16 检查与维护 · Review](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/16-check.md) — 交稿前逐项检查
+- [17 资源 · Resources](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/17-resources.md) — 原始文件与使用范围
+
+## Optional
+
+- [网页版](https://brand.wonz.ai/) — 查看排版、动效和交互。
+- [完整 PDF](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf) — 133 页。
