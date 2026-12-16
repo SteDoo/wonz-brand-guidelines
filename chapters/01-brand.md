@@ -2,7 +2,7 @@
 
 从一条身体信号，走到自己可以选择的下一步。
 
-**温致是一家做恢复科技的AI健康公司。**
+**温致是一家做恢复科技的 AI 健康公司。**
 WONZ is an AI health company focused on recovery technology.
 
 | 项目 | 中文 | English |
@@ -62,7 +62,7 @@ N 中神经调节包含 taVNS 方向。各类练习分别验证，不能相互�
 **看气质，不打卡。** 判断作品是否长出温致的气息：有审美的锋利也有情绪的安定，有科技的清醒也有人的温度。不同媒介允许不同音量，但都指向同一个温致。
 
 #### 30 秒公司介绍，中文与英文
-温致是一家做恢复科技的AI健康公司。很多人每天都能看到自己的身体数据。我们关心的是，看完以后，还能做什么？温致围绕这个问题开展生理信号感知、神经调节和日常练习的研究与产品设计。我们希望帮助人们理解自己的状态，主动选择合适的练习，逐步培养自我恢复的能力。
+温致是一家做恢复科技的 AI 健康公司。很多人每天都能看到自己的身体数据。我们关心的是，看完以后，还能做什么？温致围绕这个问题开展生理信号感知、神经调节和日常练习的研究与产品设计。我们希望帮助人们理解自己的状态，主动选择合适的练习，逐步培养自我恢复的能力。
 WONZ is an AI health company focused on recovery technology. We start with a question. Once you’ve seen your health data, what can you do next? Our work spans physiological sensing, neuromodulation and everyday practices. Our aim is to help people understand how they feel, choose how to respond and build their capacity to recover over time.
 #### 回顾公司时怎么讲
 先讲使命、愿景与价值观，再问“拿着锤子找钉子，还是拿着钉子找锤子？”从用户看完一次测量后的需要讲起，最后介绍恢复科技如何把已有积累放在一起。

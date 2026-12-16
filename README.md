@@ -10,7 +10,16 @@ Make recovery a skill.
 
 温致是一家做恢复科技的 AI 健康公司。我们关注人们看懂身体信号之后，能为自己做些什么。这里收录温致对外使用的品牌语言、视觉规范和应用示例。
 
-[浏览网页版](https://brand.wonz.ai/) · [阅读完整规范](BRAND.md) · [下载 133 页 PDF](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf) · [下载资料包](https://github.com/SteDoo/wonz-brand-guidelines/archive/refs/heads/main.zip)
+[浏览网页版](https://brand.wonz.ai/) · [阅读完整规范](BRAND.md) · [下载 135 页 PDF](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf) · [下载资料包](https://github.com/SteDoo/wonz-brand-guidelines/archive/refs/heads/main.zip)
+
+## 按任务速查
+
+| 我要做什么 | 从这里开始 | 交付前核对 |
+| --- | --- | --- |
+| 写文案 | [按场景选写法](https://brand.wonz.ai/#write) · [查功效和证据](https://brand.wonz.ai/#evidence) | 一般功效句核实型号和市场依据。引用论文另查九项。 |
+| 做视频 | [影像与 KV](chapters/11-image.md) · [选动效](https://brand.wonz.ai/#library) | 对照机型、佩戴侧别、屏幕与线材，检查产品特写。 |
+| 做演示 | [选择听众与模板](https://brand.wonz.ai/#decks) | 替换演示数据，按实际使用场景核对文字与图片。 |
+| 做设计或开发 | [色彩](chapters/06-color.md) · [读取 JSON](design-tokens.json) | 日常先看五色核心，App 模式色与恢复力四态分别使用。 |
 
 ## 给 AI 的入口
 
@@ -59,6 +68,10 @@ Make recovery a skill.
 
 [标志原件](assets/svg/) · [配色与对比度](https://brand.wonz.ai/#color) · [动效放映台](https://brand.wonz.ai/#library) · [演示规范](https://brand.wonz.ai/#decks)
 
+[手持近景](assets/image/hand-960.webp) · [沙发人物](assets/image/man-960.webp) · [左耳局部](assets/image/ear-960.webp) · [窗边人物](assets/image/woman-768.webp)
+
+人物图用于对照构图和细节。A5230 和海外版 A5231 都是一根线连左耳。上图使用 A5231 的英文界面。Duo 配 A4800 的设计为双耳听音，左耳电刺激。产品外观和界面以对应型号及市场版本为准。
+
 五类听众，六版模板。编辑和播放在品牌网站进行。演示样件中的数字仅用于展示版式。
 
 | 场景 | 网页 | 文件 |
@@ -72,7 +85,7 @@ Make recovery a skill.
 
 ## 引用与版本
 
-当前为 **v4.5 试行版 · R8d**。规范全文、设计参数与 PDF 来自[温致品牌网站](https://brand.wonz.ai/)。分章文件保留原文，交互示例和视频由网站提供。若需固定本次引用，可使用 [v4.5-r8d](https://github.com/SteDoo/wonz-brand-guidelines/tree/v4.5-r8d)，或将直读地址中的 `main` 换成 `v4.5-r8d`。
+当前为 **v4.5 试行版 · R9**。规范全文、设计参数与 PDF 来自[温致品牌网站](https://brand.wonz.ai/)。分章文件保留原文，交互示例和视频由网站提供。若需固定本次引用，可使用 [v4.5-r9](https://github.com/SteDoo/wonz-brand-guidelines/tree/v4.5-r9)，或将直读地址中的 `main` 换成 `v4.5-r9`。
 
 本仓库开放阅读、下载与 AI 检索。品牌标志、产品图与图版用于温致品牌相关用途。使用字体时遵循各自许可。产品信息以对应型号、市场及版本的说明书为准。
 

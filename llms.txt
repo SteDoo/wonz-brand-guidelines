@@ -1,6 +1,6 @@
 # 温致 WONZ · Brand Guidelines · 4.5 试行版
 
-> R8d · 简体中文。温致研发用于日常恢复的技术。品牌口号为「让恢复，成为一种能力。」 / Make recovery a skill.
+> R9 · 简体中文。温致研发用于日常恢复的技术。品牌口号为「让恢复，成为一种能力。」 / Make recovery a skill.
 > Public reference for WONZ Recovery Tech. This trial edition includes Chinese guidance and selected English copy.
 
 ## 读取方式
@@ -14,7 +14,9 @@
 ## 应用提示
 
 - 先辨认「规定」「建议做法」「示例」和「反例」。引用文案时保留适用条件。反例只用于检查。
-- 区分品牌方向、在售功能和研究发现。文案涉及产品时核实对应型号、版本、市场和说明书。演示数字仅供示例。
+- 区分品牌方向、在售功能和研究发现。一般功效句按型号、市场、当地说明书和依据核实。引用论文另查九项。演示数字仅供示例。
+- 先核对机型。A5230 和海外图版 A5231 单线到左耳，Duo 配 A4800 的方案为双耳音频、左耳电刺激，须保留研发状态。人物图不能代替产品规格。
+- 日常配色先看五色核心。App 模式点色与恢复力四态分别查第 13、8 章。
 - 首次介绍使用 V4。W 只接替独立的 W 加点小标。App 图标使用 V5。固定页头例外见第 5 章。
 - 中文主题句「恢复，也有开始键。」用于用户主动选择的场景。保留品牌口号的独立用途。
 - 标明所用版本和章节。品牌标志、产品图与图版用于温致品牌相关用途。
@@ -42,4 +44,4 @@
 ## Optional
 
 - [网页版](https://brand.wonz.ai/) — 查看排版、动效和交互。
-- [完整 PDF](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf) — 133 页。
+- [完整 PDF](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf) — 135 页。
