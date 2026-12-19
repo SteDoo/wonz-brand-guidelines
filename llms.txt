@@ -1,6 +1,6 @@
 # 温致 WONZ · Brand Guidelines · 4.5 试行版
 
-> R9 · 简体中文。温致研发用于日常恢复的技术。品牌口号为「让恢复，成为一种能力。」 / Make recovery a skill.
+> R10 · 简体中文。温致研发用于日常恢复的技术。品牌口号为「让恢复，成为一种能力。」 / Make recovery a skill.
 > Public reference for WONZ Recovery Tech. This trial edition includes Chinese guidance and selected English copy.
 
 ## 读取方式
@@ -28,7 +28,7 @@
 - [03 文案 · Copy and evidence](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/03-voice.md) — 产品文案、证据、功效表述和反例
 - [04 标志 · Logos](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/04-logo.md) — V1–V5 的使用场合、尺寸和禁忌
 - [05 辅助标识 W · Auxiliary W](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/05-small-mark.md) — 独立小图标、恢复键和固定页头例外
-- [06 色彩 · Colour](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/06-color.md) — 通用色、色族、搭配和对比度
+- [06 色彩 · Colour](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/06-color.md) — 五个核心色、四种金色的用法、App 模式色与恢复力四态、配色和对比度
 - [07 字体与留白 · Typography and spacing](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/07-type.md) — 中英文、字号、网格和间距
 - [08 数据与指标 · Metrics](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/08-data.md) — 数据通道、恢复力四态和缺值
 - [09 运动 · Motion](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/09-motion.md) — 缓动、错帧、转场和声音

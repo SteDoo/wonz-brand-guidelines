@@ -51,7 +51,7 @@ Make recovery a skill.
 | [03　文案](chapters/03-voice.md) | 产品文案、证据、功效表述和反例 | [查看](https://brand.wonz.ai/#voice) |
 | [04　标志](chapters/04-logo.md) | V1–V5 的使用场合、尺寸和禁忌 | [查看](https://brand.wonz.ai/#logo) |
 | [05　辅助标识 W](chapters/05-small-mark.md) | 独立小图标、恢复键和固定页头例外 | [查看](https://brand.wonz.ai/#small-mark) |
-| [06　色彩](chapters/06-color.md) | 通用色、色族、搭配和对比度 | [查看](https://brand.wonz.ai/#color) |
+| [06　色彩](chapters/06-color.md) | 五个核心色、四种金色的用法、App 模式色与恢复力四态、配色和对比度 | [查看](https://brand.wonz.ai/#color) |
 | [07　字体与留白](chapters/07-type.md) | 中英文、字号、网格和间距 | [查看](https://brand.wonz.ai/#type) |
 | [08　数据与指标](chapters/08-data.md) | 数据通道、恢复力四态和缺值 | [查看](https://brand.wonz.ai/#data) |
 | [09　运动](chapters/09-motion.md) | 缓动、错帧、转场和声音 | [查看](https://brand.wonz.ai/#motion) |
@@ -85,7 +85,7 @@ Make recovery a skill.
 
 ## 引用与版本
 
-当前为 **v4.5 试行版 · R9**。规范全文、设计参数与 PDF 来自[温致品牌网站](https://brand.wonz.ai/)。分章文件保留原文，交互示例和视频由网站提供。若需固定本次引用，可使用 [v4.5-r9](https://github.com/SteDoo/wonz-brand-guidelines/tree/v4.5-r9)，或将直读地址中的 `main` 换成 `v4.5-r9`。
+当前为 **v4.5 试行版 · R10**。规范全文、设计参数与 PDF 来自[温致品牌网站](https://brand.wonz.ai/)。分章文件保留原文，交互示例和视频由网站提供。若需固定本次引用，可使用 [v4.5-r10](https://github.com/SteDoo/wonz-brand-guidelines/tree/v4.5-r10)，或将直读地址中的 `main` 换成 `v4.5-r10`。
 
 本仓库开放阅读、下载与 AI 检索。品牌标志、产品图与图版用于温致品牌相关用途。使用字体时遵循各自许可。产品信息以对应型号、市场及版本的说明书为准。
 

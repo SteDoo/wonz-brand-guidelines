@@ -1,32 +1,32 @@
 {
   "name": "温致 WONZ",
   "version": "4.5",
-  "revision": "R9",
+  "revision": "R10",
   "status": "trial",
   "label": "4.5 试行版",
   "language": "zh-CN",
   "source": "https://brand.wonz.ai/",
   "repository": "https://github.com/SteDoo/wonz-brand-guidelines",
-  "tag": "v4.5-r9",
+  "tag": "v4.5-r10",
   "scope": "公开阅读、引用与 AI 检索。品牌标志、产品图与图版用于温致品牌相关用途。",
   "entrypoints": {
     "guide": {
       "path": "BRAND.md",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/BRAND.md",
-      "sha256": "0d9e928b19395aaf7321313d6a14ee353e3cbeb65093a4af987405d32e4d7210",
-      "bytes": 108103
+      "sha256": "892eb127af2df6fb756d2c15b49e6a4c19b463689f97560461d0f884f76523be",
+      "bytes": 109779
     },
     "routing": {
       "path": "llms.txt",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/llms.txt",
-      "sha256": "4ce09fe67b173772a9293c185c5456eeffa0e627a0fc0796584bf7d2ff8f8347",
-      "bytes": 5170
+      "sha256": "a5648057cefe6078e6d9912b40121d1687e216a44114e5a4105217742dcce872",
+      "bytes": 5226
     },
     "fullText": {
       "path": "llms-full.txt",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/llms-full.txt",
-      "sha256": "0d9e928b19395aaf7321313d6a14ee353e3cbeb65093a4af987405d32e4d7210",
-      "bytes": 108103
+      "sha256": "892eb127af2df6fb756d2c15b49e6a4c19b463689f97560461d0f884f76523be",
+      "bytes": 109779
     },
     "tokens": {
       "path": "design-tokens.json",
@@ -37,14 +37,14 @@
     "pdf": {
       "path": "WONZ-Brand-4.5.pdf",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf",
-      "sha256": "baaaabc391723800a9b56ac7a2b3d6ce466b7f0343151eaad7165336e62e3ee6",
-      "bytes": 13819236
+      "sha256": "abb97b6dfededa37fc631cbc1e0d23de2a96ebe90e2f95985457db30cc423d00",
+      "bytes": 13836649
     },
     "motion": {
       "path": "motion.json",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/motion.json",
-      "sha256": "9288feed6be3ce1973ed9741a91e30901e80417f0e20824c260c1136653833ac",
-      "bytes": 33177
+      "sha256": "893312823d26db6559155eb7c3fbeb433fd9859d3b77ecc5d9ab0e3e2a6d4487",
+      "bytes": 33178
     },
     "favicon": {
       "path": "assets/favicon.svg",
@@ -212,12 +212,12 @@
       "number": 6,
       "title": "色彩",
       "en": "Colour",
-      "topics": "通用色、色族、搭配和对比度",
+      "topics": "五个核心色、四种金色的用法、App 模式色与恢复力四态、配色和对比度",
       "page": "https://brand.wonz.ai/#color",
       "path": "chapters/06-color.md",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/06-color.md",
-      "sha256": "805fc33f079f939ad255ed81d96ab0ca54f53179dfa787e5c98500ab1379e451",
-      "bytes": 9241
+      "sha256": "aa7d12f5039bde8ec60c35ce78fb442633668d76d6edf7ef49be6aaa38501bfe",
+      "bytes": 10917
     },
     {
       "number": 7,
