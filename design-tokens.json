@@ -1290,5 +1290,62 @@
     "value": "#22E8E0"
    }
   ]
+ },
+ "presentation": {
+  "name": "图文讲演",
+  "chapter": 14,
+  "note": "BP、招商方案、路演、公司与业务介绍的默认做法。accent 与 compare 只用于图文讲演，不计入 28 个规范色。",
+  "stage": {
+   "width": 1920,
+   "height": 1080,
+   "margin": 72,
+   "headerY": 46,
+   "titleY": 106,
+   "bodyY": [
+    250,
+    964
+   ]
+  },
+  "type": {
+   "cover": 104,
+   "title": 60,
+   "subtitle": 28,
+   "figure": 96,
+   "group": [
+    34,
+    42
+   ],
+   "body": [
+    24,
+    28
+   ],
+   "labelMin": 20,
+   "source": 18
+  },
+  "color": {
+   "accent": "#D2B58B",
+   "compare": "#9CC3E4",
+   "achieved": "#83E4CA",
+   "past": "#5C84A8",
+   "text": "#F2EBE0",
+   "signal": "#08CA95",
+   "background": [
+    "#020B16",
+    "#051A30",
+    "#0B2F55"
+   ]
+  },
+  "density": {
+   "bodyChars": [
+    150,
+    350
+   ],
+   "splitAbove": 500,
+   "titleChars": [
+    12,
+    28
+   ]
+  },
+  "motion": "static"
  }
 }

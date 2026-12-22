@@ -1,6 +1,6 @@
 # 温致 WONZ · Brand Guidelines · 4.5 试行版
 
-> R10 · 简体中文。温致研发用于日常恢复的技术。品牌口号为「让恢复，成为一种能力。」 / Make recovery a skill.
+> R11 · 简体中文。温致研发用于日常恢复的技术。品牌口号为「让恢复，成为一种能力。」 / Make recovery a skill.
 > Public reference for WONZ Recovery Tech. This trial edition includes Chinese guidance and selected English copy.
 
 ## 读取方式
@@ -17,6 +17,7 @@
 - 区分品牌方向、在售功能和研究发现。一般功效句按型号、市场、当地说明书和依据核实。引用论文另查九项。演示数字仅供示例。
 - 先核对机型。A5230 和海外图版 A5231 单线到左耳，Duo 配 A4800 的方案为双耳音频、左耳电刺激，须保留研发状态。人物图不能代替产品规格。
 - 日常配色先看五色核心。App 模式点色与恢复力四态分别查第 13、8 章。
+- 做 BP、招商方案、路演和公司介绍，先读第 14 章的图文讲演，尺寸与用色见 design-tokens.json 的 presentation。
 - 首次介绍使用 V4。W 只接替独立的 W 加点小标。App 图标使用 V5。固定页头例外见第 5 章。
 - 中文主题句「恢复，也有开始键。」用于用户主动选择的场景。保留品牌口号的独立用途。
 - 标明所用版本和章节。品牌标志、产品图与图版用于温致品牌相关用途。
@@ -36,7 +37,7 @@
 - [11 影像与 KV · Imagery and key visuals](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/11-image.md) — 产品、人物、光线、构图和交图
 - [12 物料 · Applications](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/12-material.md) — 包装、名片、网站和展台
 - [13 App · App](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/13-app.md) — 背景、模式点色、数字与操作
-- [14 演示 · Presentations](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/14-decks.md) — 五类听众、六版演示和导出
+- [14 演示 · Presentations](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/14-decks.md) — 图文讲演、五类听众、六版模板和导出
 - [15 组件库与动效 · Motion library](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/15-library.md) — 动效模板、选型和样片
 - [16 检查与维护 · Review](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/16-check.md) — 交稿前逐项检查
 - [17 资源 · Resources](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/17-resources.md) — 原始文件与使用范围
@@ -44,4 +45,4 @@
 ## Optional
 
 - [网页版](https://brand.wonz.ai/) — 查看排版、动效和交互。
-- [完整 PDF](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf) — 135 页。
+- [完整 PDF](https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf) — 139 页。

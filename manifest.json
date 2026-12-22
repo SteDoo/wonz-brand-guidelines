@@ -1,49 +1,49 @@
 {
   "name": "温致 WONZ",
   "version": "4.5",
-  "revision": "R10",
+  "revision": "R11",
   "status": "trial",
   "label": "4.5 试行版",
   "language": "zh-CN",
   "source": "https://brand.wonz.ai/",
   "repository": "https://github.com/SteDoo/wonz-brand-guidelines",
-  "tag": "v4.5-r10",
+  "tag": "v4.5-r11",
   "scope": "公开阅读、引用与 AI 检索。品牌标志、产品图与图版用于温致品牌相关用途。",
   "entrypoints": {
     "guide": {
       "path": "BRAND.md",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/BRAND.md",
-      "sha256": "892eb127af2df6fb756d2c15b49e6a4c19b463689f97560461d0f884f76523be",
-      "bytes": 109779
+      "sha256": "6f4b78897e2b98d1d95d98eac30e6907fa5ef21583e8110922afba1e7a46196f",
+      "bytes": 114464
     },
     "routing": {
       "path": "llms.txt",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/llms.txt",
-      "sha256": "a5648057cefe6078e6d9912b40121d1687e216a44114e5a4105217742dcce872",
-      "bytes": 5226
+      "sha256": "29f48754b02c27ab91ca438e787f0e5a070ac18f7e5eb3a28da584b517dd3803",
+      "bytes": 5383
     },
     "fullText": {
       "path": "llms-full.txt",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/llms-full.txt",
-      "sha256": "892eb127af2df6fb756d2c15b49e6a4c19b463689f97560461d0f884f76523be",
-      "bytes": 109779
+      "sha256": "6f4b78897e2b98d1d95d98eac30e6907fa5ef21583e8110922afba1e7a46196f",
+      "bytes": 114464
     },
     "tokens": {
       "path": "design-tokens.json",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/design-tokens.json",
-      "sha256": "00b98df9769fba8dc7718c74836769690e6684f608aabe18f6b2f2b5bc2a313c",
-      "bytes": 23540
+      "sha256": "fd896d1d784376b37cf14129235213c3c012faf7571c41ba93202a18148a438e",
+      "bytes": 24465
     },
     "pdf": {
       "path": "WONZ-Brand-4.5.pdf",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/WONZ-Brand-4.5.pdf",
-      "sha256": "abb97b6dfededa37fc631cbc1e0d23de2a96ebe90e2f95985457db30cc423d00",
-      "bytes": 13836649
+      "sha256": "abd662c0569bdbee1cb6a953580d5d321d75061886be3e3ea4ea59a08bf71d74",
+      "bytes": 15335496
     },
     "motion": {
       "path": "motion.json",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/motion.json",
-      "sha256": "893312823d26db6559155eb7c3fbeb433fd9859d3b77ecc5d9ab0e3e2a6d4487",
+      "sha256": "f4ef8ff5d46b0cb9fcfb7579870b48aa11c2b3102e177b5593e3e489a03f1c41",
       "bytes": 33178
     },
     "favicon": {
@@ -300,12 +300,12 @@
       "number": 14,
       "title": "演示",
       "en": "Presentations",
-      "topics": "五类听众、六版演示和导出",
+      "topics": "图文讲演、五类听众、六版模板和导出",
       "page": "https://brand.wonz.ai/#decks",
       "path": "chapters/14-decks.md",
       "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/chapters/14-decks.md",
-      "sha256": "8670481074dee61c3190f73c6d7afc236baec5066bdf50626670930f48448f95",
-      "bytes": 5257
+      "sha256": "d32535115edabd568540efdf3ec3b0efa098b18de866b541cdf747a6e83e1080",
+      "bytes": 9942
     },
     {
       "number": 15,
@@ -560,5 +560,29 @@
         "bytes": 182668
       }
     }
-  ]
+  ],
+  "illustratedDeck": {
+    "name": "图文讲演",
+    "chapter": 14,
+    "use": "BP、招商方案、路演、公司与业务介绍、专家讲演和讲课页",
+    "note": "虚构项目，数字均为示例",
+    "preview": {
+      "path": "assets/image/illustrated-six.webp",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/image/illustrated-six.webp",
+      "sha256": "d784efcb15a68a45936dbab92aeb9a4cb28b2d67ebbeb3a1dcd1f60635c21c74",
+      "bytes": 155244
+    },
+    "layouts": {
+      "path": "assets/image/illustrated-layouts.webp",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/assets/image/illustrated-layouts.webp",
+      "sha256": "ae440dcda1edb58fc0e71fb5d41a58e2340d6e021cd25ae71555947ae90230a6",
+      "bytes": 531342
+    },
+    "pdf": {
+      "path": "templates/samples/illustrated-deck.pdf",
+      "url": "https://raw.githubusercontent.com/SteDoo/wonz-brand-guidelines/main/templates/samples/illustrated-deck.pdf",
+      "sha256": "46c877582671810411a4859e6c3a73b88f1c3182149ad8783d6e7c2d3038a21e",
+      "bytes": 4528183
+    }
+  }
 }
